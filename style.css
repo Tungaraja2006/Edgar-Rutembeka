@@ -1,0 +1,55 @@
+body {
+    margin: 0;
+    height: 100vh;
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    transition: background-color 0.5s ease;
+}
+
+h1 {
+    margin-bottom: 10px;
+}
+
+.description {
+    max-width: 500px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.circle-buttons {
+    position: relative;
+    width: 250px;
+    height: 250px;
+    margin-bottom: 20px;
+}
+
+.circle-buttons button {
+    position: absolute;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    color: white;
+    transition: transform 0.3s;
+}
+
+.circle-buttons button:hover {
+    transform: scale(1.2);
+}
+
+/* Position buttons in a circle */
+.circle-buttons button.red { background-color: red; top: 0; left: 50%; transform: translateX(-50%); }
+.circle-buttons button.blue { background-color: blue; top: 50%; left: 100%; transform: translate(-50%, -50%); }
+.circle-buttons button.yellow { background-color: yellow; color: black; top: 100%; left: 50%; transform: translate(-50%, -100%); }
+.circle-buttons button.random { background-color: black; top: 50%; left: 0; transform: translate(-50%, -50%); }
+
+.info {
+    max-width: 500px;
+    text-align: center;
+    font-weight: bold;
+}

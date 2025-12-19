@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Color Change (Circular Buttons)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Color Change</h1>
+
+    <p class="description">
+        Click any button to change the background color. Each button represents a color, and its meaning is displayed below.
+    </p>
+
+    <div class="circle-buttons">
+        <button class="red" onclick="setColor('red')">Red</button>
+        <button class="blue" onclick="setColor('blue')">Blue</button>
+        <button class="yellow" onclick="setColor('yellow')">Yellow</button>
+        <button class="random" onclick="setRandomColor()">Random</button>
+    </div>
+
+    <p id="colorInfo" class="info">Choose a color to see its description.</p>
+
+    <script src="script.js"></script>
+</body>
+</html>
